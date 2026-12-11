@@ -1,0 +1,8 @@
+streamlit
+chromadb
+sentence-transformers
+google-genai
+pandas
+python-dotenv
+# only needed if you switch LLM_PROVIDER to claude:
+# anthropic
